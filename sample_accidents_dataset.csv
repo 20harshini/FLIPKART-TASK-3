@@ -1,0 +1,21 @@
+ID,Severity,Start_Time,Temperature(F),Humidity(%),Pressure(in),Wind_Speed(mph),Visibility(mi),Weather_Condition,Sunrise_Sunset,State,Amenity,Bump,Crossing,Give_Way,Junction,No_Exit,Railway,Roundabout,Station,Stop,Traffic_Calming,Traffic_Signal,Turning_Loop,Street,Description
+A-1,1,2023-01-01 00:00:00,60,50,30.0,5,10,Clear,Day,CA,0,0,1,0,1,0,0,0,1,0,0,1,0,I-80,Accident on I-80 near exit 45
+A-2,2,2023-01-01 06:00:00,72,60,29.8,7,8,Clouds,Day,TX,1,0,0,0,1,0,0,0,0,1,0,1,0,Main St,Minor crash at Main St crossing
+A-3,3,2023-01-01 12:00:00,55,55,30.1,3,12,Rain,Night,FL,0,0,1,1,1,0,0,0,1,0,0,0,0,SR-5,Heavy rain caused slowdown on SR-5
+A-4,4,2023-01-01 18:00:00,40,80,29.7,10,6,Fog,Night,NY,1,0,0,0,0,0,0,0,0,1,0,0,0,CR-10,Foggy conditions on CR-10
+A-5,2,2023-01-02 00:00:00,80,40,30.2,4,10,Clear,Day,CA,0,0,1,0,1,0,0,0,1,0,0,1,0,I-90,Accident on I-90
+A-6,3,2023-01-02 06:00:00,68,45,30.0,6,9,Rain,Day,TX,1,0,0,1,1,0,0,0,0,1,0,1,0,Elm St,Crash near Elm St
+A-7,1,2023-01-02 12:00:00,50,70,29.9,2,11,Clear,Night,FL,0,0,1,0,1,0,0,0,1,0,0,0,0,Highway 50,Traffic jam on Highway 50
+A-8,4,2023-01-02 18:00:00,35,90,29.6,9,5,Snow,Night,NY,1,0,0,0,0,0,0,0,0,1,0,0,0,Farm Rd,Snowy accident on Farm Rd
+A-9,3,2023-01-03 00:00:00,77,55,30.3,5,10,Clouds,Day,CA,0,0,1,1,1,0,0,0,1,0,0,1,0,I-5,Pileup on I-5
+A-10,2,2023-01-03 06:00:00,64,60,30.1,8,8,Rain,Day,TX,1,0,0,0,1,0,0,0,0,1,0,1,0,Broadway,Collision at Broadway
+A-11,1,2023-01-03 12:00:00,61,65,30.0,4,9,Clear,Night,FL,0,0,1,0,1,0,0,0,1,0,0,0,0,Route 1,Incident on Route 1
+A-12,4,2023-01-03 18:00:00,48,85,29.8,6,7,Fog,Night,NY,1,0,0,1,0,0,0,0,0,1,0,0,0,Country Rd,Car skid on Country Rd
+A-13,2,2023-01-04 00:00:00,79,50,30.2,3,12,Clear,Day,CA,0,0,1,0,1,0,0,0,1,0,0,1,0,I-10,Major accident on I-10
+A-14,3,2023-01-04 06:00:00,67,55,30.0,7,10,Clouds,Day,TX,1,0,0,0,1,0,0,0,0,1,0,1,0,1st Ave,Slow traffic on 1st Ave
+A-15,1,2023-01-04 12:00:00,56,70,30.1,2,11,Rain,Night,FL,0,0,1,1,1,0,0,0,1,0,0,0,0,Highway 101,Accident on Highway 101
+A-16,4,2023-01-04 18:00:00,42,80,29.9,10,6,Snow,Night,NY,1,0,0,0,0,0,0,0,0,1,0,0,0,Rural Rd,Icy road on Rural Rd
+A-17,3,2023-01-05 00:00:00,83,45,30.4,4,9,Clear,Day,CA,0,0,1,0,1,0,0,0,1,0,0,1,0,I-70,Minor accident on I-70
+A-18,2,2023-01-05 06:00:00,70,50,30.0,6,8,Rain,Day,TX,1,0,0,1,1,0,0,0,0,1,0,1,0,Pine St,Crash at Pine St
+A-19,1,2023-01-05 12:00:00,58,65,29.8,3,10,Clouds,Night,FL,0,0,1,0,1,0,0,0,1,0,0,0,0,Route 9,Accident on Route 9
+A-20,4,2023-01-05 18:00:00,39,85,29.7,8,5,Fog,Night,NY,1,0,0,0,0,0,0,0,0,1,0,0,0,County Rd,Fog-related crash on County Rd
